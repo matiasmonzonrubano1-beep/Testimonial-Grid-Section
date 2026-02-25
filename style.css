@@ -12,6 +12,22 @@
     --color-black: hsl(0, 0%, 7%);
 }
 
+body {
+    font-family: "Barlow Semi Condensed",Arial, Helvetica, sans-serif;
+    font-size:1rem;
+}
+
+.grid_container {
+    display:grid;
+    gap:2rem;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.grid_container article {
+    background-color: var(--color-grey-100);
+}
+
 
 .attribution { font-size: 11px; text-align: center; }
 
